@@ -1,0 +1,7 @@
+create virtual environment
+pip install -r requirements.txt
+python ims_runner.py makemigrations
+python ims_runner.py migrate
+python ims_runner.py runserver
+
+
